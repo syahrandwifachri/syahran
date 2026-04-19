@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>🤖 ROBOT LIBRARY SYSTEM</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #020617;
+    --panel: #0f172a;
+    --neon: #00f5ff;
+    --neon2: #7c3aed;
+    --text: #e5e7eb;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #020617, #000);
+    color: var(--text);
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    color: var(--neon);
+    text-shadow: 0 0 10px var(--neon);
+}
+
+.card {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid var(--neon);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px var(--neon);
+}
+
+.search-bar {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    border: 1px solid var(--neon);
+    color: var(--neon);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+}
+
+input, select {
+    background: #020617;
+    border: 1px solid #334155;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.btn {
+    background: linear-gradient(45deg, var(--neon), var(--neon2));
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(2, 6, 23, 0.9);
+    border: 1px solid var(--neon);
+}
+
+th {
+    background: #020617;
+    color: var(--neon);
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #1e293b;
+}
+
+.badge {
+    border: 1px solid var(--neon2);
+    color: var(--neon2);
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+pre {
+    background: black;
+    color: #00ff9f;
+    padding: 15px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>🤖 PERPUSTAKAAN SYAHRAN DWI FACHRI</h2>
+
+<!-- SEARCH (tidak aktif) -->
+<input type="text" class="search-bar" placeholder="🔍 Scan Buku...">
+
+<!-- FORM (tidak tersambung database) -->
+<div class="card">
+<div class="grid">
+<input type="text" placeholder="Kode">
+<input type="text" placeholder="Judul">
+<input type="text" placeholder="Penulis">
+
+<select>
+<option>Teknologi</option>
+<option>Novel</option>
+<option>Filsafat</option>
+<option>Sains</option>
+<option>Ekonomi</option>
+<option>Sejarah</option>
+<option>Agama</option>
+<option>Komik</option>
+</select>
+
+<input type="number" value="1">
+
+<button class="btn">SAVE</button>
+</div>
+</div>
+
+<!-- TABLE (data dummy) -->
+<table>
+<thead>
+<tr>
+<th>Kode</th>
+<th>Judul</th>
+<th>Penulis</th>
+<th>Kategori</th>
+<th>Stok</th>
+<th>Aksi</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>B001</td>
+<td>Belajar AI</td>
+<td>Robot Dev</td>
+<td><span class="badge">Teknologi</span></td>
+<td>10</td>
+<td><span style="color:cyan">Edit</span> | <span style="color:red">Hapus</span></td>
+</tr>
+
+<tr>
+<td>B002</td>
+<td>Dasar Pemrograman</td>
+<td>Coder X</td>
+<td><span class="badge">Sains</span></td>
+<td>5</td>
+<td><span style="color:cyan">Edit</span> | <span style="color:red">Hapus</span></td>
+</tr>
+</tbody>
+</table>
+
+<h4>📡 DATA JSON</h4>
+<pre>
+{
+  "status": "static",
+  "message": "Ini hanya HTML tanpa PHP & database"
+}
+</pre>
+
+</div>
+
+</body>
+</html>
